@@ -4,7 +4,7 @@ Bộ não cá nhân cho Claude Code và Codex: luật làm việc, memory, skill
 Brain là một workspace riêng, **không cài vào** `~/.claude`, `~/.codex`, `~/.agents`: mở phiên bằng
 `claude-brain` / `codex-brain` từ repo nào cũng được, gốc phiên là brain.
 
-> Repo này là **GitHub public** (`Truonghioo4/myownbrain`). File nào không bị `.gitignore` chặn coi như đã
+> Repo này là **GitHub public** (`Truonghioo4/secondbrain`). File nào không bị `.gitignore` chặn coi như đã
 > công khai — secret chỉ để trong `private/` (xem `private/README.md`).
 
 ## Cấu trúc
@@ -29,7 +29,7 @@ Brain là một workspace riêng, **không cài vào** `~/.claude`, `~/.codex`, 
 Cần `git`, `zsh`, `jq` (`brew install jq`). Tuỳ chọn, chỉ khi test UI: Node + `npm i -g @playwright/cli`.
 
 ```bash
-git clone https://github.com/Truonghioo4/myownbrain.git ~/Workspaces/MyOwnBrain
+git clone https://github.com/Truonghioo4/secondbrain.git ~/Workspaces/MyOwnBrain
 zsh ~/Workspaces/MyOwnBrain/install.sh
 ```
 

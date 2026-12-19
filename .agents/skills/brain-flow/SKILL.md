@@ -563,7 +563,7 @@ Workspace. `status` trong frontmatter của `BRIEF.md`/`SRS.md` là trạng thá
 — chấp nhận được**, vì kết luận đã gói trong `VERIFY.md`. Không chia theo nhánh git: một ticket có thể
 qua nhiều nhánh, tên nhánh ghi trong `README.md`.
 
-**Trước khi commit đồ bền của brain:** repo này push lên GitHub (private) (MyOwnBrain: 14/12/2026 remote chuyển sang GitHub.) — soát tên, email, dữ
+**Trước khi commit đồ bền của brain:** repo này push lên GitHub (public) (MyOwnBrain: 14/12/2026 remote chuyển sang GitHub.) — soát tên, email, dữ
 liệu khách hàng, token, `.env` trong các file đó, che hoặc bỏ trước khi `git add`.
 
 **Dọn:** worktree xoá sau khi MR merge thì `<RUN>` đi theo, không ai phải dọn. `on-hold` giữ worktree.

@@ -6,7 +6,7 @@ status: active
 # Sync Guide — Brain Folder
 
 > **MyOwnBrain: đừng làm theo phương án auto-sync ở đây.** Brain này ở `~/Workspaces/MyOwnBrain`,
-> remote `origin` = GitHub (`Truonghioo4/myownbrain`, public, từ 14/12/2026), nhiều phiên cùng commit một lúc — `-X theirs` sẽ đè mất việc của
+> remote `origin` = GitHub (`Truonghioo4/secondbrain`, public, từ 14/12/2026), nhiều phiên cùng commit một lúc — `-X theirs` sẽ đè mất việc của
 > phiên khác. Auto-sync 1 tiếng dùng `tools/brain-sync.sh` (cài: `bash tools/brain-sync.sh install`):
 > conflict giữ cả hai bản, file dính secret/sai khuôn giữ ở máy. Lý do chỉnh so với prompt của chủ brain
 > ghi ở đầu script.

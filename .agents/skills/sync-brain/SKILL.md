@@ -5,7 +5,7 @@ description: Đồng bộ brain với GitHub ngay — chạy tools/brain-sync.sh
 
 # /sync-brain
 
-Brain là repo **GitHub public** `Truonghioo4/myownbrain` (nhánh `master`). Việc sync do
+Brain là repo **GitHub public** `Truonghioo4/secondbrain` (nhánh `master`). Việc sync do
 `tools/brain-sync.sh` làm: commit thay đổi, kéo bản remote về, đẩy lên — một lượt.
 
 ## Khi nào dùng
