@@ -2,7 +2,6 @@
 - [Hỏi quyết định bằng AskUserQuestion](hoi-quyet-dinh-bang-askuserquestion.md) — từng câu một, dựng thành cổng bấm được; mỗi câu 3–4 option thật
 - [Ưu tiên làm thẳng hơn gọi dàn vai](uu-tien-lam-thang-hon-goi-dan-vai.md) — bug nhỏ đã rõ gốc rễ thì tự làm, flow nhiều vai để dành cho schema/auth/nhiều shop
 - [Tự chọn khi giao nghiên cứu cải tiến](tu-chon-khi-giao-nghien-cuu-cai-tien.md) — "xem còn update gì" thì tự chọn và làm, đừng bắt chọn từ danh sách
-- [Bản tin sáng dưới 10 dòng](ban-tin-sang-duoi-10-dong.md) — morning briefing phải ngắn, không quá 10 dòng
 - [Test app thật chạy nền (headless)](test-app-chay-nen-headless.md) — không mở cửa sổ browser, trừ khi có lỗi cần nhìn, cần auth tay, hoặc được yêu cầu
 - [Dạy tiếng Anh khi chat bằng tiếng Anh](day-tieng-anh-khi-chat-bang-tieng-anh.md) — TOEIC 450; tin tiếng Anh có lỗi thì hỏi "Do you mean:" bằng AskUserQuestion, option là các câu đúng kèm helptext, chọn xong mới làm
 - [Nhánh mới thì tạo workspace Orca riêng](nhanh-moi-tao-workspace-orca.md) — không switch nhánh ở repo chính; dựng node_modules, .env, codegraph, marker trong workspace trước khi giao dev
@@ -10,4 +9,3 @@
 - [Sửa tại chỗ, không vẽ lại frame](sua-tai-cho-khong-ve-lai-frame.md) — frame đã có trên OpenPencil thì chỉ sửa đúng node, dặn cả agent
 - [Bot Orca dùng tiếng Anh](bot-orca-dung-tieng-anh.md) — luật, file, thư giữa bot bằng tiếng Anh; nói với anh và docs Momoi thì tiếng Việt
 - [Hỏi mức trước khi giao bot](hoi-muc-truoc-khi-giao-bot.md) — việc mới cho bot Orca: hỏi anh low/medium/high bằng AskUserQuestion trước khi gửi; không để bot tự chọn cỡ
-- [Đã rời công ty cũ](da-roi-cong-ty-cu.md) — dữ liệu công ty để ở ~/Archive ngoài git; brain public không ghi tên hay dữ liệu công ty
