@@ -57,6 +57,9 @@ Stage xong thì soát diff đã stage — luật và lý do ở `rules` §4.
 
 ## 3. Message — khuôn cố định
 
+**Viết bằng tiếng Anh dễ hiểu, ngắn gọn** — cả hai dòng: từ thông dụng, câu ngắn, không dùng từ cầu kỳ.
+Commit cũ trong repo viết tiếng Việt cũng vẫn viết tiếng Anh. MyOwnBrain: anh chốt 20/12/2026.
+
 Message gồm **đúng hai phần, theo thứ tự này**:
 
 1. **Dòng 1** — `<type>(<scope>): <mô tả>`. Tối đa 72 ký tự, thể mệnh lệnh, không viết hoa chữ
@@ -68,7 +71,7 @@ Hết. Không có phần thứ ba.
 
 `type`: `feat` `fix` `refactor` `chore` `docs` `test` `perf` `style`
 
-    fix(playwright): điền storefront password từ get-keys thay vì bắt đăng nhập tay
+    fix(playwright): read storefront password from get-keys
 
 Không kể quá trình ("thử X rồi đổi sang Y"), không liệt kê file đã sửa — diff đã nói rồi.
 
